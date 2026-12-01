@@ -1,0 +1,16 @@
+name: formation
+version: "1.0.0"
+profile: formation
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets: ["target", "dbt_packages"]
+
+# Garde ces deux lignes à la fin du fichier : la plateforme de cours lit ce journal pour corriger tes exercices.
+# Le reste du fichier est à toi, tu le compléteras au fil des leçons.
+flags:
+  log_format_file: json

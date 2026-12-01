@@ -1,0 +1,14 @@
+[project]
+name = "projet-dbt"
+version = "0.1.0"
+description = "Le projet dbt de la formation"
+requires-python = ">=3.13"
+dependencies = [
+    "dbt-core>=1.10",
+    "dbt-postgres>=1.9",
+    "sqlfluff>=3.3",
+    "sqlfluff-templater-dbt>=3.3",
+]
+
+[tool.uv]
+package = false
