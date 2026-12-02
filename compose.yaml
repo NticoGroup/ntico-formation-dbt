@@ -20,7 +20,7 @@ services:
       retries: 10
 
   app:
-    image: ghcr.io/nticogroup/ntico-formation-dbt:2026.12.01-07267b5
+    image: ghcr.io/nticogroup/ntico-formation-dbt:2026.12.02-3f7f725
     environment:
       DATABASE_URL: postgresql://plateforme:${PLATEFORME_PASSWORD}@postgres:5432/formation
     volumes:

@@ -3,3 +3,7 @@ target/
 dbt_packages/
 logs/
 .user.yml
+etat-prod/
+integration_tests/target/
+integration_tests/dbt_packages/
+integration_tests/logs/
